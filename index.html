@@ -56,7 +56,7 @@
     <h2>An autonomous robot that finds, lifts and delivers boxes.</h2>
     <p class="role"><b>My role:</b> head of the electrical sub-team.</p>
     <div class="media-hero">
-      <video src="assets/idp/video2.mp4" poster="assets/idp/video2.jpg" controls muted playsinline preload="metadata"></video>
+      <video data-inview src="assets/idp/video2.mp4" poster="assets/idp/video2.jpg" muted playsinline preload="metadata"></video>
     </div>
     <div class="cols">
       <div>
@@ -75,7 +75,7 @@
     <div class="gallery g3">
       <figure><img src="assets/pptx/image4.jpg" alt="Stripboard layout of the interface board" loading="lazy"><figcaption>Interface board layout (electrical team).</figcaption></figure>
       <figure><img src="assets/idp/photo1.jpg" alt="The soldered interface board mounted on the robot" loading="lazy"><figcaption>The board on the chassis.</figcaption></figure>
-      <figure><video src="assets/idp/video1.mp4" poster="assets/idp/video1.jpg" controls muted playsinline preload="none"></video><figcaption>Breadboard testing before soldering.</figcaption></figure>
+      <figure><video data-inview src="assets/idp/video1.mp4" poster="assets/idp/video1.jpg" muted playsinline preload="metadata"></video><figcaption>Breadboard testing before soldering.</figcaption></figure>
       <figure><img src="assets/idp/photo2.jpg" alt="The competition arena with racks and loading zones" loading="lazy"><figcaption>The competition arena.</figcaption></figure>
       <figure><img src="assets/pptx/image3.jpg" alt="CAD render of the robot with its forklift" loading="lazy"><figcaption>CAD of the chassis and forklift (mechanical team).</figcaption></figure>
       <figure><img src="assets/pptx/image5.jpg" alt="Navigation flowchart" loading="lazy"><figcaption>Navigation logic (software team).</figcaption></figure>
@@ -89,9 +89,10 @@
     <p class="kicker">02 · Part IA Integrated Electronics Project · March 2025 · with Jack Ellis</p>
     <h2>Tilt a breadboard, change the note.</h2>
     <p class="role"><b>My role:</b> we each built our own circuit for every stage and worked through the design together.</p>
-    <div class="video-row">
-      <figure><video src="assets/iep/full.mp4" poster="assets/iep/full.jpg" controls playsinline preload="metadata"></video><figcaption>Final test: pitch follows the tilt from +90° to –90°. Sound on.</figcaption></figure>
+    <div class="media-hero portrait">
+      <video data-inview data-sound src="assets/iep/full.mp4" poster="assets/iep/full.jpg" muted playsinline preload="metadata"></video>
     </div>
+    <p class="caption-center">Final test: pitch follows the tilt from +90° to –90°. Turn the sound on.</p>
     <div class="cols">
       <div>
         <h3>The build</h3>
@@ -106,8 +107,8 @@
       </div>
     </div>
     <div class="gallery g2">
-      <figure><video src="assets/iep/accelerometer.mp4" poster="assets/iep/accelerometer.jpg" controls playsinline preload="none"></video><figcaption>Accelerometer calibration on the scope.</figcaption></figure>
-      <figure><video src="assets/iep/speaker.mp4" poster="assets/iep/speaker.jpg" controls playsinline preload="none"></video><figcaption>Speaker driver test with a frequency sweep.</figcaption></figure>
+      <figure><video data-inview data-sound src="assets/iep/accelerometer.mp4" poster="assets/iep/accelerometer.jpg" muted playsinline preload="metadata"></video><figcaption>Accelerometer calibration on the scope.</figcaption></figure>
+      <figure><video data-inview data-sound src="assets/iep/speaker.mp4" poster="assets/iep/speaker.jpg" muted playsinline preload="metadata"></video><figcaption>Speaker driver test with a frequency sweep.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -119,7 +120,7 @@
     <h2>A remote-controlled bomb-disposal robot, built mostly over video calls.</h2>
     <p class="role"><b>My role:</b> electronics and code, with Gloria Chan. I researched the interaction system and built and tested the radio, motor and camera subsystems at home during lockdown.</p>
     <div class="media-hero portrait">
-      <video src="assets/qinetiq/video4.mp4" poster="assets/qinetiq/video4.jpg" controls muted playsinline preload="metadata"></video>
+      <video data-inview src="assets/qinetiq/video4.mp4" poster="assets/qinetiq/video4.jpg" muted playsinline preload="metadata"></video>
     </div>
     <div class="cols">
       <div>
@@ -248,7 +249,7 @@
   <h2 class="section-title">More</h2>
   <div class="cards light">
     <article class="card">
-      <video src="assets/cad/straight.mp4" poster="assets/cad/straight.jpg" autoplay muted loop playsinline preload="none"></video>
+      <video data-inview src="assets/cad/straight.mp4" poster="assets/cad/straight.jpg" muted playsinline preload="metadata"></video>
       <h3>Rollercoaster carriage in SolidWorks</h3>
       <p class="meta">Part IA drawing · 2024</p>
       <p>Parts, assemblies, a detailed chassis drawing and motion studies of the carriage on straight and curved track.</p>
@@ -277,7 +278,7 @@
 <!-- ABOUT -->
 <section class="about dark" id="about">
   <div class="wrap about-grid">
-    <img class="portrait" src="assets/me.jpg" alt="Emilio Dorai Raj" onerror="this.remove()">
+    <img class="headshot" src="assets/me.jpg" alt="Emilio Dorai Raj" onerror="this.remove()">
     <div>
       <h2>About</h2>
       <p>I'm a third-year engineering student at Jesus College, Cambridge, specialising in Information &amp; Computer Engineering. I grew up between Singapore, Riyadh, Doha and the UK, and served in the Singapore Armed Forces before university.</p>
@@ -299,5 +300,6 @@
 </footer>
 
 </main>
+<script src="main.js" defer></script>
 </body>
 </html>
