@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emilio Dorai Raj – Portfolio</title>
+<meta name="description" content="Portfolio of Emilio Dorai Raj, Information & Computer Engineering student at the University of Cambridge. Electronics, robots, signals and AI, built and tested in the real world.">
+<link rel="preconnect" href="https://rsms.me/">
+<link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#top">Emilio Dorai Raj</a>
+  <nav>
+    <a href="#work">Work</a>
+    <a href="#signals">Signals</a>
+    <a href="#more">More</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <video class="hero-video" src="assets/idp/video2.mp4" poster="assets/idp/video2.jpg" autoplay muted loop playsinline></video>
+  <div class="hero-shade"></div>
+  <div class="hero-text">
+    <p class="eyebrow">Information &amp; Computer Engineering · University of Cambridge</p>
+    <h1>I build hardware,<br>then test it where it can fail.</h1>
+    <p class="lede">Robots, circuits, radios and AI tools, from a school bomb-disposal robot to an autonomous warehouse vehicle. Each project below says what I did, what broke, and what I learnt.</p>
+    <a class="btn" href="#work">See the work</a>
+  </div>
+</section>
+
+<!-- INDEX -->
+<section class="index wrap" id="work">
+  <h2 class="section-title">Selected work</h2>
+  <div class="index-grid">
+    <a href="#idp" class="index-card"><span>01</span>Autonomous warehouse robot</a>
+    <a href="#iep" class="index-card"><span>02</span>Accelerometer synthesiser</a>
+    <a href="#qinetiq" class="index-card"><span>03</span>Bomb-disposal robot</a>
+    <a href="#launcher" class="index-card" hidden><span>04</span>Arduino projectile launcher</a>
+    <a href="#cuds" class="index-card"><span>04</span>Screen-time companion device</a>
+    <a href="#flight" class="index-card"><span>05</span>AI-built flight price tracker</a>
+  </div>
+</section>
+
+<!-- 01 IDP -->
+<section class="project dark" id="idp">
+  <div class="wrap">
+    <p class="kicker">01 · Part IB Integrated Design Project · team project</p>
+    <h2>An autonomous robot that finds, lifts and delivers boxes.</h2>
+    <p class="role"><b>My role:</b> head of the electrical sub-team.</p>
+    <div class="media-hero">
+      <video src="assets/idp/video2.mp4" poster="assets/idp/video2.jpg" controls muted playsinline preload="metadata"></video>
+    </div>
+    <div class="cols">
+      <div>
+        <h3>The brief</h3>
+        <p>Build a line-following vehicle (PicoBot, MicroPython) that leaves its start box, searches four loading zones, reads a QR code on each box to learn its destination, lifts it with a forklift and drops it on the right rack, upper or lower level, before parking again when time runs out.</p>
+        <h3>What I did</h3>
+        <p>I led the electrical design. We designed every subsystem on the breadboard before committing to the stripboard interface board, then laid the board out to match the chassis so that wires did not cross. Component values were chosen so that each actuator got the power it needed. When the circuit changed during soldering, I added spare 3-pin connectors so that later changes would not mean rebuilding the board.</p>
+      </div>
+      <div>
+        <h3>What went wrong</h3>
+        <p>On its first competition run the robot crashed because of a software bug. Restarted, it followed the line, and we scored –5, in the top half. The run showed that if the robot reaches a junction slightly misaligned, the code never sees the junction. Software testing could only start once the electrical and mechanical prototype existed, and when the line sensors had to move, the navigation code had to be rewritten around the new layout.</p>
+        <h3>What I learnt</h3>
+        <p>Talk across sub-teams more often so that dependencies are clear, and get a testable robot onto the track as early as possible: most of our tuning was trial and error on the real course.</p>
+      </div>
+    </div>
+    <div class="gallery g3">
+      <figure><img src="assets/pptx/image4.jpg" alt="Stripboard layout of the interface board" loading="lazy"><figcaption>Interface board layout (electrical team).</figcaption></figure>
+      <figure><img src="assets/idp/photo1.jpg" alt="The soldered interface board mounted on the robot" loading="lazy"><figcaption>The board on the chassis.</figcaption></figure>
+      <figure><video src="assets/idp/video1.mp4" poster="assets/idp/video1.jpg" controls muted playsinline preload="none"></video><figcaption>Breadboard testing before soldering.</figcaption></figure>
+      <figure><img src="assets/idp/photo2.jpg" alt="The competition arena with racks and loading zones" loading="lazy"><figcaption>The competition arena.</figcaption></figure>
+      <figure><img src="assets/pptx/image3.jpg" alt="CAD render of the robot with its forklift" loading="lazy"><figcaption>CAD of the chassis and forklift (mechanical team).</figcaption></figure>
+      <figure><img src="assets/pptx/image5.jpg" alt="Navigation flowchart" loading="lazy"><figcaption>Navigation logic (software team).</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 02 IEP -->
+<section class="project" id="iep">
+  <div class="wrap">
+    <p class="kicker">02 · Part IA Integrated Electronics Project · March 2025 · with Jack Ellis</p>
+    <h2>Tilt a breadboard, change the note.</h2>
+    <p class="role"><b>My role:</b> we each built our own circuit for every stage and worked through the design together.</p>
+    <div class="video-row">
+      <figure><video src="assets/iep/full.mp4" poster="assets/iep/full.jpg" controls playsinline preload="metadata"></video><figcaption>Final test: pitch follows the tilt from +90° to –90°. Sound on.</figcaption></figure>
+    </div>
+    <div class="cols">
+      <div>
+        <h3>The build</h3>
+        <p>A synthesiser powered by a 5&nbsp;V USB phone charger, using only parts from the ADALP2000 kit. An ADXL327 accelerometer measures tilt. An OP27 op-amp subtractor (reference set by a 6.8/26.8 potential divider, ≈1.27&nbsp;V) removes the accelerometer's DC offset. An AD654 voltage-to-frequency converter turns that voltage into a square-wave tone, and a ZN3310A MOSFET switches the speaker.</p>
+        <p>I laid the breadboard out left to right in signal order, so each stage could be isolated and checked on the PicoScope before the next was added, and used staples instead of loose wires to cut clutter.</p>
+      </div>
+      <div>
+        <h3>Measured, not assumed</h3>
+        <p>The accelerometer swung only from 1.25 to 2.15&nbsp;V, a 0.9&nbsp;V range on a 1.25&nbsp;V offset. The MOSFET needed more than its ≈2&nbsp;V gate threshold, so to test the speaker stage I built a temporary amplifier and swept the generator from 1 to 2&nbsp;kHz.</p>
+        <h3>What I'd change</h3>
+        <p>The op-amp's output range came out slightly higher than predicted. A PCB and precision components would tighten the gap between theory and measurement.</p>
+      </div>
+    </div>
+    <div class="gallery g2">
+      <figure><video src="assets/iep/accelerometer.mp4" poster="assets/iep/accelerometer.jpg" controls playsinline preload="none"></video><figcaption>Accelerometer calibration on the scope.</figcaption></figure>
+      <figure><video src="assets/iep/speaker.mp4" poster="assets/iep/speaker.jpg" controls playsinline preload="none"></video><figcaption>Speaker driver test with a frequency sweep.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 03 QINETIQ -->
+<section class="project dark" id="qinetiq">
+  <div class="wrap">
+    <p class="kicker">03 · QinetiQ Young Engineers' Scheme · Malvern College · 2020–21 · team of 4</p>
+    <h2>A remote-controlled bomb-disposal robot, built mostly over video calls.</h2>
+    <p class="role"><b>My role:</b> electronics and code, with Gloria Chan. I researched the interaction system and built and tested the radio, motor and camera subsystems at home during lockdown.</p>
+    <div class="media-hero portrait">
+      <video src="assets/qinetiq/video4.mp4" poster="assets/qinetiq/video4.jpg" controls muted playsinline preload="metadata"></video>
+    </div>
+    <div class="cols">
+      <div>
+        <h3>The system</h3>
+        <p>QinetiQ set the brief as a customer: a small, durable robot that can be driven without line of sight from at least 10&nbsp;m and that disables a simulated bomb. We chose a drill on a height-adjustable arm to pierce the bomb's water reservoir. I built the electronics around an Arduino UNO: a joystick sending x/y values over nRF24L01 2.4&nbsp;GHz transceivers, an L298N dual H-bridge driving the 12&nbsp;V track motors from a separate battery pack, and an ESP32-CAM streaming images for forensics.</p>
+        <p>Before choosing the nRF24L01, I compared it with HC-12, LoRa and Bluetooth modules on range, data rate, latency and what I could actually get hold of in lockdown.</p>
+      </div>
+      <div>
+        <h3>What went wrong</h3>
+        <p>Most of the project happened online, so parts were whatever I could buy (some came from a small electronics shack), and the Arduino and transceivers had to be bought twice. The transceiver link malfunctioned, and the camera only worked within range of a Wi-Fi network. Subsystems were redesigned repeatedly to fit the tools and parts we had.</p>
+        <h3>What I learnt</h3>
+        <p>With hindsight I would have used Bluetooth control instead. The bigger lesson was that a design on paper and a working prototype are different things, and you only find the gap by building.</p>
+      </div>
+    </div>
+    <div class="gallery g4">
+      <figure><img src="assets/docx/image16.jpg" alt="Serial monitor showing joystick values received over radio" loading="lazy"><figcaption>First successful radio link: joystick values received.</figcaption></figure>
+      <figure><img src="assets/docx/image20.jpg" alt="Motor test on a desk" loading="lazy"><figcaption>Motor driver test at home.</figcaption></figure>
+      <figure><img src="assets/qinetiq/photo3.jpg" alt="Robot electronics on a workshop bench" loading="lazy"><figcaption>Assembly in the workshop.</figcaption></figure>
+      <figure><img src="assets/docx/image30.jpg" alt="The finished robot with its drill" loading="lazy"><figcaption>The finished robot.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 04 LAUNCHER (media pending) -->
+<section class="project" id="launcher" hidden>
+  <div class="wrap">
+    <p class="kicker">04 · Personal project</p>
+    <h2>An Arduino-controlled projectile launcher.</h2>
+    <p class="role"><b>My role:</b> solo build.</p>
+    <p class="pending">Videos coming soon.</p>
+  </div>
+</section>
+
+<!-- 05 CUDS -->
+<section class="project dark" id="cuds">
+  <div class="wrap">
+    <p class="kicker">04 · Cambridge University Design Society · Michaelmas 2025</p>
+    <h2>A physical pet that grows when children put the phone down.</h2>
+    <p class="role"><b>My role:</b> project lead. I designed the app interface, sketched the interface concepts, designed the presentation and wrote its problem, insight and behaviour-change sections.</p>
+    <div class="media-hero"><img src="assets/cuds/slide7.jpg" alt="Hand-drawn app interface ideas" loading="lazy"></div>
+    <div class="cols">
+      <div>
+        <h3>The idea</h3>
+        <p>Screen-time limits are easy to bypass and app blockers feel like punishment. Our insight was that children respond to tangible play and emotional attachment, and that physical friction interrupts impulsive use. So we designed a hybrid: a physical pet device paired with a companion app, where social-media time is earned through real-world actions like studying, sleeping well and time outdoors.</p>
+      </div>
+      <div>
+        <h3>Where it stands</h3>
+        <p>This is a design, not a build: drawings, CAD mock-ups and an interface concept developed with designers who were not engineers. At the end-of-term showcase an architect gave us ideas for taking it forward. The next steps are the ones I most want to do: functional prototypes and trials with children aged 7–13.</p>
+      </div>
+    </div>
+    <div class="gallery g2">
+      <figure><img src="assets/cuds/slide3.jpg" alt="Why current solutions fall short" loading="lazy"><figcaption>The problem.</figcaption></figure>
+      <figure><img src="assets/cuds/slide11.jpg" alt="The behaviour change system" loading="lazy"><figcaption>The behaviour-change system.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 06 FLIGHT -->
+<section class="project" id="flight">
+  <div class="wrap">
+    <p class="kicker">05 · Personal project · 2026 · built with AI</p>
+    <h2>A price tracker for every flight I'd saved, built in one night.</h2>
+    <p class="role"><b>My role:</b> solo, using Claude Code.</p>
+    <div class="media-hero"><img src="assets/flight/chart.png" alt="Flight price alerts over time with a linear regression forecast" loading="lazy"></div>
+    <div class="cols">
+      <div>
+        <h3>How it works</h3>
+        <p>A Python command-line tool logs into Gmail over IMAP, finds Skyscanner price-alert emails, and parses the route, price, alert date and departure date. It stores them in SQLite (a unique email ID stops duplicates) and plots any route's price history with a scikit-learn linear regression up to departure.</p>
+      </div>
+      <div>
+        <h3>What the chart shows</h3>
+        <p>Sixteen real alerts for a Lima–Buenos Aires–Iguazú trip. The straight-line fit says prices fall by about £110 a month, all the way to almost nothing on departure day. They won't. Flight prices aren't linear in time, so the next version needs a model built on days-to-departure, not a straight line.</p>
+        <p>Building it showed me that the limit was no longer what I knew how to code, but what I could think of to build.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNALS -->
+<section class="signals dark" id="signals">
+  <div class="wrap">
+    <p class="kicker">Signals, radios and data · Part IB–IIA coursework</p>
+    <h2>From the antenna to the bits.</h2>
+    <div class="cards">
+      <article class="card">
+        <img src="assets/sdr/test2.png" alt="OFDM constellations and recovered image before and after correction" loading="lazy">
+        <h3>OFDM over the air with a software-defined radio</h3>
+        <p class="meta">Part IIA Extension Activity · 2026</p>
+        <p>Built an OFDM transmitter and receiver in Python, then ran it over the air on ADALM-Pluto SDRs. The receiver recovered the text <code>HELLO OFDM FROM PLUTO 123</code> with zero bit errors, and sent an image over the air: at 5&nbsp;dB SNR, the receiver's corrections cut the bit-error rate from 0.50 to 0.0017.</p>
+      </article>
+      <article class="card">
+        <img src="assets/rf/radio.png" alt="Oscilloscope capture of the assembled radio" loading="lazy">
+        <h3>A superheterodyne AM radio, one block at a time</h3>
+        <p class="meta">Part IIA 3B1 RF Electronics · Nov 2026</p>
+        <p>Characterised each block of a medium-wave receiver: an RF tank tuning 520–1600&nbsp;kHz with Q ≈ 91 at 1&nbsp;MHz, a local oscillator that held its 455&nbsp;kHz offset only over part of the dial, a 444–468&nbsp;kHz IF filter, the mixer and the demodulator. Assembled, it picked up BBC Radio Cambridgeshire; the simpler "crystal set" picked up nothing.</p>
+      </article>
+      <article class="card">
+        <img src="assets/ssp/q2-log.png" alt="Histogram of transformed random samples with theoretical density" loading="lazy">
+        <h3>Random number generation from scratch</h3>
+        <p class="meta">Part IIA 3F3 Statistical Signal Processing · 2026</p>
+        <p>Wrote a linear congruential generator and turned uniform samples into other distributions by transformation and the inverse-CDF method, checking each histogram against theory. The full report tested a physical "random" pointer over 214 observations.</p>
+      </article>
+      <article class="card">
+        <img src="assets/signals/page-3.jpg" alt="Windowed DFT spectra" loading="lazy" class="contain">
+        <h3>Windowing and spectral leakage</h3>
+        <p class="meta">Part IB extended coursework · March 2026</p>
+        <p>Compared rectangular, Hann, Hamming and Blackman windows on a two-tone signal with a deliberately off-bin 5.25&nbsp;Hz tone, to show the trade-off between leakage and frequency resolution.</p>
+      </article>
+      <article class="card">
+        <img src="assets/data/CO2_combined_fit.png" alt="Atmospheric CO2 from 1958 to 2019 with fitted model" loading="lazy">
+        <h3>Modelling 60 years of atmospheric CO₂</h3>
+        <p class="meta">Part IB data science</p>
+        <p>Fitted linear and quadratic trends to the Mauna Loa CO₂ record from 1958 to 2019, then used the DFT to find and model the yearly cycle left in the residuals.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- MORE -->
+<section class="more wrap" id="more">
+  <h2 class="section-title">More</h2>
+  <div class="cards light">
+    <article class="card">
+      <video src="assets/cad/straight.mp4" poster="assets/cad/straight.jpg" autoplay muted loop playsinline preload="none"></video>
+      <h3>Rollercoaster carriage in SolidWorks</h3>
+      <p class="meta">Part IA drawing · 2024</p>
+      <p>Parts, assemblies, a detailed chassis drawing and motion studies of the carriage on straight and curved track.</p>
+    </article>
+    <article class="card">
+      <div class="textcard">MCP</div>
+      <h3>Talk: the Model Context Protocol</h3>
+      <p class="meta">Claude Builder Club @ Cambridge · 28 Nov 2026</p>
+      <p>Explained why AI models need a standard way to reach tools and data, how MCP's tools, resources and prompts work, and ran a live demo of Claude Code working with Notion through MCP.</p>
+    </article>
+    <article class="card">
+      <div class="textcard">py</div>
+      <h3>Flood warning system</h3>
+      <p class="meta">Part IA computing · with Jack Ellis</p>
+      <p>A Python package that fetches live river-level data from the Environment Agency and analyses monitoring stations, developed with Git, GitHub and unit tests.</p>
+    </article>
+  </div>
+
+  <h2 class="section-title small">Experience</h2>
+  <ul class="exp">
+    <li><b>Machine Learning Engineering Intern</b>, Cerberus Technology Solutions, London · 2026<br><span>Worked through the full codebase of a production model used in real-world mortgage reviews.</span></li>
+    <li><b>Oracle workshops</b>, Oracle, Muscat · April 2026<br><span>APEX &amp; Generative AI, Database 26ai Machine Learning, and OCI core services.</span></li>
+  </ul>
+</section>
+
+<!-- ABOUT -->
+<section class="about dark" id="about">
+  <div class="wrap about-grid">
+    <img class="portrait" src="assets/me.jpg" alt="Emilio Dorai Raj" onerror="this.remove()">
+    <div>
+      <h2>About</h2>
+      <p>I'm a third-year engineering student at Jesus College, Cambridge, specialising in Information &amp; Computer Engineering. I grew up between Singapore, Riyadh, Doha and the UK, and served in the Singapore Armed Forces before university.</p>
+      <p>I want to build consumer devices where AI runs on the device itself, on a battery budget, and I want to understand every layer that makes that possible, from the transistor to the product in someone's hand.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2>Get in touch.</h2>
+    <p class="links">
+      <a href="mailto:ecd59@cam.ac.uk">ecd59@cam.ac.uk</a>
+      <a href="#" id="linkedin" hidden>LinkedIn</a>
+    </p>
+    <p class="fine">© 2026 Emilio Dorai Raj</p>
+  </div>
+</footer>
+
+</main>
+</body>
+</html>
