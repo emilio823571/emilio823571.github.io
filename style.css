@@ -280,3 +280,6 @@ figcaption{font-size:14px;color:var(--grey);margin-top:12px;letter-spacing:-.01e
   .split .media.portrait{margin:0 auto}
   .box-pair{grid-template-columns:1fr}
 }
+
+.duo.tall{max-width:760px;margin-left:auto;margin-right:auto;grid-template-columns:1fr 1fr!important}
+.duo.tall figure video{aspect-ratio:9/16}
