@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find. Lift. Deliver. – Emilio Dorai Raj</title>
+<meta name="description" content="Portfolio of Emilio Dorai Raj, Information & Computer Engineering student at the University of Cambridge. Electronics, robots, signals and AI, built and tested in the real world.">
+<link rel="preconnect" href="https://rsms.me/">
+<link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+<link rel="stylesheet" href="../style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="project-page">
+
+<header class="localnav">
+  <div class="localnav-inner">
+    <a class="ln-title" href="../index.html">Emilio Dorai Raj</a>
+    <nav>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#signals">Signals</a>
+      <a href="../index.html#about">About</a>
+      <a class="ln-cta" href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="chapter" id="idp">
+  <div class="wrap">
+    <a class="back" href="../index.html#projects">← All projects</a>
+    <p class="eyebrow reveal">Integrated Design Project</p>
+    <h2 class="headline reveal">Find. Lift. Deliver.</h2>
+    <p class="intro reveal">An autonomous robot that finds, lifts and delivers boxes. <b>Part IB team project. I was head of the electrical sub-team.</b></p>
+  </div>
+  <div class="wrap">
+    <div class="split">
+      <div class="split-media">
+    <div class="media portrait reveal">
+      <video data-inview src="../assets/idp/video1.mp4" poster="../assets/idp/video1.jpg" width="576" height="1024" muted playsinline preload="metadata"></video>
+    </div>
+    <p class="caption center">Breadboard testing before soldering.</p>
+      </div>
+      <div class="leads single">
+      <p class="reveal"><b>The brief.</b> Build a line-following vehicle (PicoBot, MicroPython) that leaves its start box, searches four loading zones, reads a QR code on each box to learn its destination, lifts it with a forklift and drops it on the right rack, upper or lower level, before parking again when time runs out.</p>
+      <p class="reveal"><b>I led the electrical design.</b> We designed every subsystem on the breadboard before committing to the stripboard interface board, then laid the board out to match the chassis so that wires did not cross. Component values were chosen so that each actuator got the power it needed. When the circuit changed during soldering, I added spare 3-pin connectors so that later changes would not mean rebuilding the board.</p>
+      <p class="reveal"><b>Then it crashed.</b> On its first competition run the robot crashed because of a software bug. Restarted, it followed the line, and we scored –5, in the top half. The run showed that if the robot reaches a junction slightly misaligned, the code never sees the junction. Software testing could only start once the electrical and mechanical prototype existed, and when the line sensors had to move, the navigation code had to be rewritten around the new layout.</p>
+      <p class="reveal"><b>What I learnt.</b> Talk across sub-teams more often so that dependencies are clear, and get a testable robot onto the track as early as possible: most of our tuning was trial and error on the real course.</p>
+      </div>
+    </div>
+  </div>
+  <div class="scroller">
+    <div class="scroller-track">
+      <figure><img src="../assets/pptx/image4.jpg" width="1405" height="1152" alt="Stripboard layout of the interface board" loading="lazy"><figcaption>Interface board layout (electrical team).</figcaption></figure>
+      <figure><img src="../assets/idp/photo1.jpg" width="1200" height="1600" alt="The soldered interface board mounted on the robot" loading="lazy"><figcaption>The board on the chassis.</figcaption></figure>
+      <figure><img src="../assets/idp/photo2.jpg" width="1600" height="1200" alt="The competition arena with racks and loading zones" loading="lazy"><figcaption>The competition arena.</figcaption></figure>
+      <figure><img src="../assets/pptx/image3.jpg" width="781" height="631" alt="CAD render of the robot with its forklift" loading="lazy"><figcaption>CAD of the chassis and forklift (mechanical team).</figcaption></figure>
+      <figure><img src="../assets/pptx/image5.jpg" width="1364" height="1600" alt="Navigation flowchart" loading="lazy"><figcaption>Navigation logic (software team).</figcaption></figure>
+    </div>
+    <div class="paddles wrap"><button class="icon-btn prev" type="button" aria-label="Previous"></button><button class="icon-btn next" type="button" aria-label="Next"></button></div>
+  </div>
+</section>
+
+<section class="next-up">
+  <div class="wrap">
+    <h2 class="section-head small">Next project</h2>
+    <div class="boxes">
+      <article class="box reveal">
+        <a class="box-media" href="../projects/iep.html" tabindex="-1" aria-hidden="true"><img src="../assets/iep/accelerometer.jpg" alt="" loading="lazy"></a>
+        <div class="box-text">
+          <p class="box-eyebrow">Integrated Electronics Project · Part IA</p>
+          <h3>Tilt to tune.</h3>
+          <p>A synthesiser whose pitch follows the tilt of a breadboard, built only from kit parts with my lab partner.</p>
+          <a class="btn-more" href="../projects/iep.html"><span>View project</span><span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>Videos play once when they scroll into view. Use the button in the corner to pause or replay.</p>
+    <p>© 2026 Emilio Dorai Raj · <a href="mailto:ecd59@cam.ac.uk">ecd59@cam.ac.uk</a></p>
+  </div>
+</footer>
+
+<script src="../main.js" defer></script>
+</body>
+</html>

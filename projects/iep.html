@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tilt to tune. – Emilio Dorai Raj</title>
+<meta name="description" content="Portfolio of Emilio Dorai Raj, Information & Computer Engineering student at the University of Cambridge. Electronics, robots, signals and AI, built and tested in the real world.">
+<link rel="preconnect" href="https://rsms.me/">
+<link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+<link rel="stylesheet" href="../style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="project-page">
+
+<header class="localnav">
+  <div class="localnav-inner">
+    <a class="ln-title" href="../index.html">Emilio Dorai Raj</a>
+    <nav>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#signals">Signals</a>
+      <a href="../index.html#about">About</a>
+      <a class="ln-cta" href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="chapter dark" id="iep">
+  <div class="wrap">
+    <a class="back" href="../index.html#projects">← All projects</a>
+    <p class="eyebrow reveal">Integrated Electronics Project</p>
+    <h2 class="headline reveal">Tilt to tune.</h2>
+    <p class="intro reveal">Tilt a breadboard, change the note. <b>Part IA · March 2025 · with my Cambridge Engineering lab partner. We each built our own circuit for every stage and worked through the design together.</b></p>
+  </div>
+  <div class="wrap">
+    <div class="split rev">
+      <div class="split-media">
+    <div class="media portrait reveal">
+      <video data-inview data-sound src="../assets/iep/full.mp4" poster="../assets/iep/full.jpg" width="480" height="848" muted playsinline preload="metadata"></video>
+    </div>
+    <p class="caption center">Final test: pitch follows the tilt from +90° to –90°. Turn the sound on.</p>
+      </div>
+      <div class="leads single">
+      <p class="reveal"><b>The build.</b> Only parts from the ADALP2000 kit. An ADXL327 accelerometer measures tilt. An OP27 op-amp subtractor (reference set by a 6.8/26.8 potential divider) removes the accelerometer's DC offset. An AD654 voltage-to-frequency converter turns that voltage into a square-wave tone, and a ZN3310A MOSFET switches the speaker.</p>
+      <p class="reveal"><b>One stage at a time.</b> I laid the breadboard out left to right in signal order, so each stage could be isolated and checked on the PicoScope before the next was added, and used staples instead of loose wires to cut clutter.</p>
+      <p class="reveal"><b>Measured, not assumed.</b> The accelerometer swung only from 1.25 to 2.15&nbsp;V. The MOSFET needed more than its ≈2&nbsp;V gate threshold, so to test the speaker stage I built a temporary amplifier and swept the generator from 1 to 2&nbsp;kHz.</p>
+      <p class="reveal"><b>What I'd change.</b> The op-amp's output range came out slightly higher than predicted. A PCB and precision components would tighten the gap between theory and measurement.</p>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat reveal"><span class="stat-num gradient">0.9 V</span><span class="stat-label">of usable swing from the accelerometer, on a 1.25 V offset</span></div>
+      <div class="stat reveal"><span class="stat-num gradient">≈1.27 V</span><span class="stat-label">reference to strip the DC offset before the tone stage</span></div>
+      <div class="stat reveal"><span class="stat-num gradient">5 V</span><span class="stat-label">from a USB phone charger powers the whole synth</span></div>
+    </div>
+    <div class="duo">
+      <figure class="reveal"><video data-inview data-sound src="../assets/iep/accelerometer.mp4" poster="../assets/iep/accelerometer.jpg" width="848" height="478" muted playsinline preload="metadata"></video><figcaption>Accelerometer calibration on the scope.</figcaption></figure>
+      <figure class="reveal"><video data-inview data-sound src="../assets/iep/speaker.mp4" poster="../assets/iep/speaker.jpg" width="848" height="478" muted playsinline preload="metadata"></video><figcaption>Speaker driver test with a frequency sweep.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="next-up">
+  <div class="wrap">
+    <h2 class="section-head small">Next project</h2>
+    <div class="boxes">
+      <article class="box reveal">
+        <a class="box-media" href="../projects/qinetiq.html" tabindex="-1" aria-hidden="true"><img src="../assets/docx/image30.jpg" alt="" class="pos-top" loading="lazy"></a>
+        <div class="box-text">
+          <p class="box-eyebrow">QinetiQ Young Engineers' Scheme · 2020–21</p>
+          <h3>Built over video calls.</h3>
+          <p>A remote-controlled bomb-disposal robot. I built the radio, motor and camera electronics at home during lockdown.</p>
+          <a class="btn-more" href="../projects/qinetiq.html"><span>View project</span><span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>Videos play once when they scroll into view. Use the button in the corner to pause or replay.</p>
+    <p>© 2026 Emilio Dorai Raj · <a href="mailto:ecd59@cam.ac.uk">ecd59@cam.ac.uk</a></p>
+  </div>
+</footer>
+
+<script src="../main.js" defer></script>
+</body>
+</html>

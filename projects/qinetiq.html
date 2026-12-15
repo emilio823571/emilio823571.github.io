@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Built over video calls. – Emilio Dorai Raj</title>
+<meta name="description" content="Portfolio of Emilio Dorai Raj, Information & Computer Engineering student at the University of Cambridge. Electronics, robots, signals and AI, built and tested in the real world.">
+<link rel="preconnect" href="https://rsms.me/">
+<link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+<link rel="stylesheet" href="../style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="project-page">
+
+<header class="localnav">
+  <div class="localnav-inner">
+    <a class="ln-title" href="../index.html">Emilio Dorai Raj</a>
+    <nav>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#signals">Signals</a>
+      <a href="../index.html#about">About</a>
+      <a class="ln-cta" href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="chapter" id="qinetiq">
+  <div class="wrap">
+    <a class="back" href="../index.html#projects">← All projects</a>
+    <p class="eyebrow reveal">QinetiQ Young Engineers' Scheme</p>
+    <h2 class="headline reveal">Built over video calls.</h2>
+    <p class="intro reveal">A remote-controlled bomb-disposal robot. <b>Malvern College · 2020–21 · team of 4. I did the electronics and code with Gloria Chan, building and testing the radio, motor and camera subsystems at home during lockdown.</b></p>
+  </div>
+  <div class="wrap">
+    <div class="split">
+      <div class="split-media">
+    <div class="media portrait reveal">
+      <video data-inview src="../assets/qinetiq/video4.mp4" poster="../assets/qinetiq/video4.jpg" width="400" height="528" muted playsinline preload="metadata"></video>
+    </div>
+      </div>
+      <div class="leads single">
+      <p class="reveal"><b>QinetiQ set the brief as a customer:</b> a small, durable robot that can be driven without line of sight and that disables a simulated bomb. We chose a drill on a height-adjustable arm to pierce the bomb's water reservoir.</p>
+      <p class="reveal"><b>I built the electronics around an Arduino UNO:</b> a joystick sending x/y values over nRF24L01 transceivers, an L298N dual H-bridge driving the 12&nbsp;V track motors from a separate battery pack, and an ESP32-CAM streaming images for forensics. Before choosing the nRF24L01, I compared it with HC-12, LoRa and Bluetooth modules on range, data rate, latency and what I could actually get hold of in lockdown.</p>
+      <p class="reveal"><b>Then lockdown happened.</b> Parts were whatever I could buy (some came from a small electronics shack), and the Arduino and transceivers had to be bought twice. The transceiver link malfunctioned, and the camera only worked within range of a Wi-Fi network. Subsystems were redesigned repeatedly to fit the tools and parts we had.</p>
+      <p class="reveal"><b>What I learnt.</b> With hindsight I would have used Bluetooth control instead. The bigger lesson was that a design on paper and a working prototype are different things, and you only find the gap by building.</p>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat reveal"><span class="stat-num gradient">10 m</span><span class="stat-label">minimum control range, without line of sight</span></div>
+      <div class="stat reveal"><span class="stat-num gradient">2.4 GHz</span><span class="stat-label">nRF24L01 radio link from joystick to robot</span></div>
+      <div class="stat reveal"><span class="stat-num gradient">4</span><span class="stat-label">radio modules compared before choosing one</span></div>
+    </div>
+  </div>
+  <div class="scroller">
+    <div class="scroller-track">
+      <figure><img src="../assets/docx/image16.jpg" width="306" height="414" alt="Serial monitor showing joystick values received over radio" loading="lazy"><figcaption>First successful radio link: joystick values received.</figcaption></figure>
+      <figure><img src="../assets/docx/image20.jpg" width="298" height="509" alt="Motor test on a desk" loading="lazy"><figcaption>Motor driver test at home.</figcaption></figure>
+      <figure><img src="../assets/docx/image30.jpg" width="412" height="538" alt="The finished robot with its drill" loading="lazy"><figcaption>The finished robot.</figcaption></figure>
+    </div>
+    <div class="paddles wrap"><button class="icon-btn prev" type="button" aria-label="Previous"></button><button class="icon-btn next" type="button" aria-label="Next"></button></div>
+  </div>
+</section>
+
+<section class="next-up">
+  <div class="wrap">
+    <h2 class="section-head small">Next project</h2>
+    <div class="boxes">
+      <article class="box reveal">
+        <a class="box-media" href="../projects/launcher.html" tabindex="-1" aria-hidden="true"><img src="../assets/launcher/photo4.jpg" alt="" loading="lazy"></a>
+        <div class="box-text">
+          <p class="box-eyebrow">Personal project</p>
+          <h3>Solo, start to launch.</h3>
+          <p>An Arduino-controlled projectile launcher, built end to end on my own.</p>
+          <a class="btn-more" href="../projects/launcher.html"><span>View project</span><span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>Videos play once when they scroll into view. Use the button in the corner to pause or replay.</p>
+    <p>© 2026 Emilio Dorai Raj · <a href="mailto:ecd59@cam.ac.uk">ecd59@cam.ac.uk</a></p>
+  </div>
+</footer>
+
+<script src="../main.js" defer></script>
+</body>
+</html>
