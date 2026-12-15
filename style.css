@@ -49,6 +49,8 @@ a{color:inherit}
 /* section headings */
 .section-head{font-size:clamp(32px,4.4vw,56px);line-height:1.07;font-weight:700;letter-spacing:-.025em;padding-bottom:40px}
 .section-head.small{font-size:clamp(28px,3.4vw,40px);margin-top:110px}
+.section-head.has-sub{padding-bottom:14px}
+.section-sub{font-size:clamp(17px,1.6vw,21px);font-weight:600;color:var(--grey);max-width:34em;margin-bottom:44px;letter-spacing:-.015em}
 .eyebrow{font-size:clamp(19px,1.9vw,24px);font-weight:600;letter-spacing:-.01em;color:var(--grey);margin-bottom:10px}
 .chapter .eyebrow,.signals .eyebrow{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
 .headline{font-size:clamp(48px,7.4vw,96px);line-height:1.03;font-weight:700;letter-spacing:-.04em;padding-bottom:.05em}
@@ -171,6 +173,7 @@ figcaption{font-size:14px;color:var(--grey);margin-top:12px;letter-spacing:-.01e
 .about{padding:150px 0 120px}
 .about-grid{display:grid;grid-template-columns:340px 1fr;gap:72px;align-items:center}
 .headshot{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r)}
+.about-title{font-size:clamp(64px,11vw,160px);line-height:1;font-weight:700;letter-spacing:-.035em;padding-bottom:.08em;width:fit-content}
 .about .eyebrow{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
 
 /* contact + footer */
@@ -261,6 +264,11 @@ figcaption{font-size:14px;color:var(--grey);margin-top:12px;letter-spacing:-.01e
 .split .leads.single{margin-top:0;gap:26px}
 .split:has(.media.wide){grid-template-columns:1.2fr 1fr}
 .next-up{background:#fff;padding:120px 0 140px}
+.box-pair{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.box-pair .box,.box-pair .box.rev{grid-template-columns:1fr;align-items:start}
+.box-pair .box.rev .box-media{order:0}
+.box-pair .box-text{padding:30px 22px 18px}
+.box-pair .box-text h3{font-size:clamp(26px,2.6vw,34px)}
 .next-up .section-head.small{margin-top:0}
 @media (max-width:900px){
   .box,.box.rev,.split,.split.rev,.split:has(.media.wide){grid-template-columns:1fr}
@@ -268,4 +276,5 @@ figcaption{font-size:14px;color:var(--grey);margin-top:12px;letter-spacing:-.01e
   .box-text{padding:28px 18px 22px}
   .split{gap:40px}
   .split .media.portrait{margin:0 auto}
+  .box-pair{grid-template-columns:1fr}
 }
