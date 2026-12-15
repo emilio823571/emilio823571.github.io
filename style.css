@@ -115,3 +115,4 @@ figcaption{font-size:14px;color:var(--muted);margin-top:8px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-video{display:none}}
 [hidden]{display:none!important}
+.solo{max-width:62ch;font-size:18px}
