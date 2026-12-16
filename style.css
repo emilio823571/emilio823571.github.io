@@ -32,12 +32,12 @@ a{color:inherit}
 
 /* hero */
 .hero{padding:88px 0 0;overflow:hidden}
-.hero{padding-top:40px}
+.hero{padding-top:40px;padding-bottom:80px}
 .hero-name{position:relative;left:50%;transform:translateX(-50%);width:max-content;white-space:nowrap;text-transform:uppercase;
   font-size:13vw;line-height:.86;font-weight:800;letter-spacing:-.045em;color:#f5f5f7;opacity:.14;margin:0;pointer-events:none;user-select:none}
 .hero-tag{font-size:clamp(44px,7.6vw,96px);line-height:1.04;font-weight:700;letter-spacing:-.035em;margin:10px auto 0;max-width:12ch;padding-bottom:.08em}
 .hero-sub{font-size:clamp(17px,1.6vw,21px);font-weight:600;color:var(--grey);margin-top:22px}
-.hero-media{width:min(420px,78vw);margin:64px auto 0;border-radius:40px 40px 0 0;overflow:hidden;transform-origin:50% 100%;
+.hero-media{width:min(420px,78vw);margin:64px auto 0;border-radius:40px;overflow:hidden;transform-origin:50% 100%;
   transform:scale(var(--s,.9));transition:transform .1s linear;line-height:0;background:var(--forest-2)}
 .hero-media video{width:100%;aspect-ratio:576/1024;object-fit:cover}
 
