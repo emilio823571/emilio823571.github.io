@@ -44,23 +44,23 @@
     <p class="caption center">Breadboard testing before soldering.</p>
       </div>
       <div class="leads single">
-      <p class="reveal"><b>The brief.</b> Build a line-following vehicle (PicoBot, MicroPython) that leaves its start box, searches four loading zones, reads a QR code on each box to learn its destination, lifts it with a forklift and drops it on the right rack, upper or lower level, before parking again when time runs out.</p>
+      <p class="reveal"><b>The brief.</b> Build a line-following vehicle on PicoBot, the robot platform the course provides, and program it in MicroPython, a version of Python that runs directly on the robot's small onboard computer (its microcontroller). The robot leaves its start box, searches four loading zones, reads a QR code on each box to learn its destination, lifts it with a forklift and drops it on the right rack, upper or lower level, before parking again when time runs out.</p>
       <p class="reveal"><b>I led the electrical design.</b> We designed every subsystem on the breadboard before committing to the stripboard interface board, then laid the board out to match the chassis so that wires did not cross. Component values were chosen so that each actuator got the power it needed. When the circuit changed during soldering, I added spare 3-pin connectors so that later changes would not mean rebuilding the board.</p>
-      <p class="reveal"><b>Then it crashed.</b> On its first competition run the robot crashed because of a software bug. Restarted, it followed the line, and we scored –5, in the top half. The run showed that if the robot reaches a junction slightly misaligned, the code never sees the junction. Software testing could only start once the electrical and mechanical prototype existed, and when the line sensors had to move, the navigation code had to be rewritten around the new layout.</p>
+      <p class="reveal"><b>Then it crashed.</b> On its first competition run the robot crashed because of a software bug. Restarted, it followed the line and finished in the top half. The run showed that if the robot reaches a junction slightly misaligned, the code never sees the junction. Software testing could only start once the electrical and mechanical prototype existed, and when the line sensors had to move, the navigation code had to be rewritten around the new layout.</p>
       <p class="reveal"><b>What I learnt.</b> Talk across sub-teams more often so that dependencies are clear, and get a testable robot onto the track as early as possible: most of our tuning was trial and error on the real course.</p>
       </div>
     </div>
     <div class="duo tall">
       <figure class="reveal"><video data-inview src="../assets/idp/course1.mp4" poster="../assets/idp/course1.jpg" width="576" height="1024" muted playsinline preload="metadata"></video><figcaption>Following the line towards the racks.</figcaption></figure>
-      <figure class="reveal"><video data-inview src="../assets/idp/course2.mp4" poster="../assets/idp/course2.jpg" width="576" height="1024" muted playsinline preload="metadata"></video><figcaption>Turning at a junction on the course.</figcaption></figure>
+      <figure class="reveal"><video data-inview src="../assets/idp/nav.mp4" poster="../assets/idp/nav.jpg" width="576" height="1018" muted playsinline preload="metadata"></video><figcaption>Navigating the course on its own: junctions, turns and loading bays (2&times; speed).</figcaption></figure>
     </div>
   </div>
   <div class="scroller">
     <div class="scroller-track">
       <figure><img src="../assets/pptx/image4.jpg" width="1405" height="1152" alt="Stripboard layout of the interface board" loading="lazy"><figcaption>Interface board layout (electrical team).</figcaption></figure>
       <figure><img src="../assets/idp/photo1.jpg" width="1200" height="1600" alt="The soldered interface board mounted on the robot" loading="lazy"><figcaption>The board on the chassis.</figcaption></figure>
-      <figure><img src="../assets/idp/measure.jpg" width="1200" height="1600" alt="Tape measure against the forklift" loading="lazy"><figcaption>Checking the forklift's lift height.</figcaption></figure>
-      <figure><img src="../assets/idp/photo2.jpg" width="1600" height="1200" alt="The competition arena with racks and loading zones" loading="lazy"><figcaption>The competition arena.</figcaption></figure>
+      <figure><img src="../assets/idp/measure.jpg" width="1200" height="1600" alt="Tape measure against the chassis" loading="lazy"><figcaption>Checking the chassis height.</figcaption></figure>
+      
       <figure><img src="../assets/pptx/image3.jpg" width="781" height="631" alt="CAD render of the robot with its forklift" loading="lazy"><figcaption>CAD of the chassis and forklift (mechanical team).</figcaption></figure>
       <figure><img src="../assets/pptx/image5.jpg" width="1364" height="1600" alt="Navigation flowchart" loading="lazy"><figcaption>Navigation logic (software team).</figcaption></figure>
     </div>
