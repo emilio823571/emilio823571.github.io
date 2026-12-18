@@ -290,3 +290,5 @@ figcaption{font-size:14px;color:var(--grey);margin-top:12px;letter-spacing:-.01e
 .media.plot img{width:100%;height:auto}
 .tile .btn-more{align-self:flex-start;background:#f5f5f7;color:var(--forest);margin-top:22px}
 .tile .btn-more::before{background:#dfeee3}
+.projects:has(+ .labs-entry){padding-bottom:24px}
+.labs-entry{padding-top:0}

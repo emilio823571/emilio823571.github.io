@@ -7,7 +7,7 @@
   <!-- MCU -->
   <rect x="300" y="110" width="280" height="220" rx="18" fill="#1b4a2c"/>
   <text x="440" y="152" fill="#fff" font-size="22" font-weight="700" text-anchor="middle">STM32 Nucleo-F746ZG</text>
-  <text x="440" y="178" fill="#cfe3d4" font-size="15" text-anchor="middle">Arm Cortex-M7 · C with Mbed</text>
+  <text x="440" y="178" fill="#cfe3d4" font-size="15" text-anchor="middle">Arm Cortex-M7 · C++ with Mbed</text>
   <rect x="326" y="200" width="228" height="34" rx="8" fill="#235a37"/>
   <text x="440" y="222" fill="#fff" font-size="14" text-anchor="middle">Pin interrupt → record colour</text>
   <rect x="326" y="242" width="228" height="34" rx="8" fill="#235a37"/>
