@@ -37,20 +37,20 @@
     <dl class="facts reveal">
       <div><dt>My role</dt><dd>Designed and built it</dd></div>
       <div><dt>Team</dt><dd>Solo, using Claude Code</dd></div>
-      <div><dt>When</dt><dd>2026 · built in one night</dd></div>
+      <div><dt>When</dt><dd>20 June 2026 · built in one night</dd></div>
       <div><dt>Built on</dt><dd>Python · Gmail IMAP · SQLite · scikit-learn</dd></div>
     </dl>
   </div>
   <div class="wrap">
-    <div class="media wide white reveal"><img src="../assets/flight/chart.png" width="1500" height="750" alt="Flight price alerts over time with a linear regression forecast" loading="lazy"></div>
+    <div class="media wide white reveal"><img src="../assets/flight/chart.png" width="1500" height="750" alt="Hamburg–Lima return fare alerts from February to April 2026, rising, with a linear regression extended to the 5 September departure" loading="lazy"></div>
     <div class="stats">
-      <div class="stat reveal"><span class="stat-num gradient">16</span><span class="stat-label">real price alerts for a Lima–Buenos Aires–Iguazú trip</span></div>
-      <div class="stat reveal"><span class="stat-num gradient">£110</span><span class="stat-label">a month: the straight-line fit's predicted price drop</span></div>
+      <div class="stat reveal"><span class="stat-num gradient">10</span><span class="stat-label">real price alerts for a Hamburg–Lima return on 5 Sep</span></div>
+      <div class="stat reveal"><span class="stat-num gradient">+£116</span><span class="stat-label">a month: the straight-line fit's predicted price rise</span></div>
       <div class="stat reveal"><span class="stat-num gradient">1</span><span class="stat-label">night to build it</span></div>
     </div>
     <div class="leads">
       <p class="reveal"><b>How it works.</b> A Python command-line tool logs into Gmail over IMAP, finds Skyscanner price-alert emails, and parses the route, price, alert date and departure date. It stores them in SQLite (a unique email ID stops duplicates) and plots any route's price history with a scikit-learn linear regression up to departure.</p>
-      <p class="reveal"><b>The model is wrong, and that's the point.</b> The straight-line fit says prices fall all the way to almost nothing on departure day. They won't. Flight prices aren't linear in time, so the next version needs a model built on days-to-departure, not a straight line.</p>
+      <p class="reveal"><b>The model is wrong, and that's the point.</b> The fare climbed from £1,125 to £1,334 in a month, and the straight-line fit extrapolates that to about £1,870 on departure day. It won't go that way: prices jump and dip from one alert to the next. Flight prices aren't linear in time, so the next version needs a model built on days-to-departure, not a straight line.</p>
       <p class="reveal"><b>What it taught me.</b> Building it showed me that the limit was no longer what I knew how to code, but what I could think of to build.</p>
     </div>
   </div>
