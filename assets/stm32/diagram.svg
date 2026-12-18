@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" font-family="Inter, Helvetica, Arial, sans-serif">
+  <title>System diagram: button, LEDs, LM75 temperature sensor and a PC around an STM32 Nucleo board</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1b4a2c"/></marker>
+  </defs>
+  <rect width="880" height="440" fill="#fff"/>
+  <!-- MCU -->
+  <rect x="300" y="110" width="280" height="220" rx="18" fill="#1b4a2c"/>
+  <text x="440" y="152" fill="#fff" font-size="22" font-weight="700" text-anchor="middle">STM32 Nucleo-F746ZG</text>
+  <text x="440" y="178" fill="#cfe3d4" font-size="15" text-anchor="middle">Arm Cortex-M7 · C with Mbed</text>
+  <rect x="326" y="200" width="228" height="34" rx="8" fill="#235a37"/>
+  <text x="440" y="222" fill="#fff" font-size="14" text-anchor="middle">Pin interrupt → record colour</text>
+  <rect x="326" y="242" width="228" height="34" rx="8" fill="#235a37"/>
+  <text x="440" y="264" fill="#fff" font-size="14" text-anchor="middle">1 s timer interrupt → log reading</text>
+  <rect x="326" y="284" width="228" height="34" rx="8" fill="#235a37"/>
+  <text x="440" y="306" fill="#fff" font-size="14" text-anchor="middle">60-sample ring buffer</text>
+  <!-- Button -->
+  <rect x="30" y="60" width="200" height="74" rx="14" fill="#f3f6f3" stroke="#1b4a2c" stroke-width="2"/>
+  <text x="130" y="92" fill="#1d1d1f" font-size="17" font-weight="700" text-anchor="middle">User button</text>
+  <text x="130" y="116" fill="#424245" font-size="13" text-anchor="middle">press = pick colour</text>
+  <path d="M230 97 L300 160" stroke="#1b4a2c" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <!-- LM75 -->
+  <rect x="30" y="250" width="200" height="90" rx="14" fill="#f3f6f3" stroke="#1b4a2c" stroke-width="2"/>
+  <text x="130" y="282" fill="#1d1d1f" font-size="17" font-weight="700" text-anchor="middle">LM75 sensor</text>
+  <text x="130" y="305" fill="#424245" font-size="13" text-anchor="middle">temperature over I²C</text>
+  <text x="130" y="325" fill="#424245" font-size="13" text-anchor="middle">alarm pin above 28 °C</text>
+  <path d="M230 280 L300 262" stroke="#1b4a2c" stroke-width="2.5" fill="none" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="262" y="258" fill="#1b4a2c" font-size="12" font-weight="600" text-anchor="middle">I²C</text>
+  <path d="M230 318 L300 300" stroke="#c1121f" stroke-width="2.5" fill="none" stroke-dasharray="6 4" marker-end="url(#a)"/>
+  <text x="262" y="330" fill="#c1121f" font-size="12" font-weight="600" text-anchor="middle">interrupt</text>
+  <!-- LEDs -->
+  <rect x="650" y="60" width="200" height="74" rx="14" fill="#f3f6f3" stroke="#1b4a2c" stroke-width="2"/>
+  <circle cx="710" cy="88" r="9" fill="#2fa84f"/><circle cx="750" cy="88" r="9" fill="#2563eb"/><circle cx="790" cy="88" r="9" fill="#dc2626"/>
+  <text x="750" y="120" fill="#424245" font-size="13" text-anchor="middle">replay sequence · flash alarm</text>
+  <path d="M580 160 L650 97" stroke="#1b4a2c" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <!-- PC -->
+  <rect x="650" y="250" width="200" height="90" rx="14" fill="#f3f6f3" stroke="#1b4a2c" stroke-width="2"/>
+  <text x="750" y="282" fill="#1d1d1f" font-size="17" font-weight="700" text-anchor="middle">Laptop</text>
+  <text x="750" y="305" fill="#424245" font-size="13" text-anchor="middle">last minute of readings,</text>
+  <text x="750" y="325" fill="#424245" font-size="13" text-anchor="middle">one per line</text>
+  <path d="M580 290 L650 295" stroke="#1b4a2c" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <text x="615" y="282" fill="#1b4a2c" font-size="12" font-weight="600" text-anchor="middle">USB serial</text>
+  <text x="440" y="392" fill="#6e6e73" font-size="13" text-anchor="middle">Activity 1: record and replay an LED sequence · Activity 2: temperature logger with a threshold alarm</text>
+</svg>

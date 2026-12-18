@@ -283,3 +283,10 @@ figcaption{font-size:14px;color:var(--grey);margin-top:12px;letter-spacing:-.01e
 
 .duo.tall{max-width:760px;margin-left:auto;margin-right:auto;grid-template-columns:1fr 1fr!important}
 .duo.tall figure video{aspect-ratio:9/16}
+
+/* lab pages: plots shown whole on white, never cropped */
+.duo.plots figure img{aspect-ratio:auto;object-fit:contain;background:#fff;padding:14px}
+.media.plot{background:#fff;padding:18px;max-width:900px}
+.media.plot img{width:100%;height:auto}
+.tile .btn-more{align-self:flex-start;background:#f5f5f7;color:var(--forest);margin-top:22px}
+.tile .btn-more::before{background:#dfeee3}
