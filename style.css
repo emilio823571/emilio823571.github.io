@@ -292,3 +292,9 @@ figcaption{font-size:14px;color:var(--grey);margin-top:12px;letter-spacing:-.01e
 .tile .btn-more::before{background:#dfeee3}
 .projects:has(+ .labs-entry){padding-bottom:24px}
 .labs-entry{padding-top:0}
+/* project fact strip */
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px;margin:44px 0 0;max-width:1000px}
+.facts div{border-top:1px solid rgba(128,128,128,.35);padding-top:14px}
+.facts dt{font-size:14px;font-weight:600;color:var(--grey);margin-bottom:6px}
+.facts dd{margin:0;font-size:17px;font-weight:600;line-height:1.35}
+@media(max-width:760px){.facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 20px}}
