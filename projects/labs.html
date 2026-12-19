@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>From the antenna to the bits. – Emilio Dorai Raj</title>
+<title>Theory, tested on the bench. – Emilio Dorai Raj</title>
 <meta name="claude:search" content="Personal engineering portfolio website with a full-width name header, stacked project boxes that open project pages, a grid of signals coursework, and contact details. Forest green and white, product-page style with large headlines, rounded photos and scroll-triggered videos.">
 <meta name="description" content="Portfolio of Emilio Dorai Raj, Information & Computer Engineering student at the University of Cambridge. Electronics, robots, signals and AI, built and tested in the real world.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,18 +31,18 @@
 <section class="chapter dark signals" id="labs">
   <div class="wrap">
     <a class="back" href="../index.html#signals">← Home</a>
-    <p class="eyebrow reveal">Devices, signals, radios and control · University labs, 2nd and 3rd Year</p>
-    <h2 class="headline reveal">From the antenna<br>to the bits.</h2>
+    <p class="eyebrow reveal">University labs</p>
+    <h2 class="headline reveal">Theory, tested<br>on the bench.</h2>
     <p class="intro reveal">Every project on this page is a lab from my <b>Cambridge Engineering degree</b>.</p>
     <div class="bento">
       <article class="tile tile-wide reveal">
         <div class="tile-text">
-          <p class="tile-meta">3rd Year, University Extension Activity · 2026 · with my lab partner</p>
+          <p class="tile-meta">3rd Year, University Extension Activity · 2026 · with a lab partner</p>
           <h3>OFDM over the air with a software-defined radio.</h3>
           <p>With my lab partner, built an OFDM transmitter and receiver in Python, then ran it over the air on ADALM-Pluto SDRs. My part was mapping bits to digital symbols, building a simple OFDM symbol, modelling multipath, and comparing simulation with the hardware results; we worked out together what drives the transmission error. The receiver recovered the text <code>HELLO OFDM FROM PLUTO 123</code>, and then an image sent over the air.</p>
           <div class="stats mini">
             <div class="stat"><span class="stat-num gradient">0</span><span class="stat-label">bit errors on the text message</span></div>
-            <div class="stat"><span class="stat-num gradient">0.0017</span><span class="stat-label">bit-error rate at 5&nbsp;dB SNR, down from 0.50 before correction</span></div>
+            <div class="stat"><span class="stat-num gradient">1 in 600</span><span class="stat-label">bits wrong sending the image over the air at 5&nbsp;dB SNR, down from 1 in 2 before correction (best of 10 runs)</span></div>
           </div>
         </div>
         <div class="tile-img"><img src="../assets/sdr/test2.png" alt="OFDM constellations and recovered image before and after correction" loading="lazy"></div>
