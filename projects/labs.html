@@ -42,7 +42,7 @@
           <p>With my lab partner, built an OFDM transmitter and receiver in Python, then ran it over the air on ADALM-Pluto SDRs. My part was mapping bits to digital symbols, building a simple OFDM symbol, modelling multipath, and comparing simulation with the hardware results; we worked out together what drives the transmission error. The receiver recovered the text <code>HELLO OFDM FROM PLUTO 123</code>, and then an image sent over the air.</p>
           <div class="stats mini">
             <div class="stat"><span class="stat-num gradient">0</span><span class="stat-label">bit errors on the text message</span></div>
-            <div class="stat"><span class="stat-num gradient">1 in 600</span><span class="stat-label">bits wrong sending the image over the air at 5&nbsp;dB SNR, down from 1 in 2 before correction (best of 10 runs)</span></div>
+            <div class="stat"><span class="stat-num gradient">99.8%</span><span class="stat-label">of the image&#39;s bits received correctly over the air in our best run, up from 50% before correction</span></div>
           </div>
         </div>
         <div class="tile-img"><img src="../assets/sdr/test2.png" alt="OFDM constellations and recovered image before and after correction" loading="lazy"></div>
