@@ -37,7 +37,7 @@
     <div class="bento">
       <article class="tile tile-wide reveal">
         <div class="tile-text">
-          <p class="tile-meta">Wireless Communications with Software-Defined Radio · with a lab partner</p>
+          <p class="tile-meta">3rd Year · Wireless Communications with Software-Defined Radio · 2026 · with a lab partner</p>
           <h3>OFDM over the air with a software-defined radio.</h3>
           <p>With my lab partner, built an OFDM transmitter and receiver in Python, then ran it over the air on ADALM-Pluto SDRs. My part was mapping bits to digital symbols, building a simple OFDM symbol, modelling multipath, and comparing simulation with the hardware results; we worked out together what drives the transmission error. The receiver recovered the text <code>HELLO OFDM FROM PLUTO 123</code>, and then an image sent over the air.</p>
           <div class="stats mini">
@@ -49,7 +49,7 @@
       </article>
       <article class="tile tile-wide reveal">
         <div class="tile-text">
-          
+          <p class="tile-meta">2nd Year · Device Programming · Feb 2026</p>
           <h3>Interrupts on bare metal.</h3>
           <p>Programmed an STM32 Arm Cortex-M7 microcontroller in C++ with Mbed. First, an LED sequence recorder: a pin interrupt picks each colour, and a double-click ends the recording, so the sequence is stored with dynamic memory. Then a temperature logger: a timer interrupt reads an LM75 sensor over I²C every second into a one-minute ring buffer, and when the sensor's 28&nbsp;°C alarm interrupt fires, the board flashes its LEDs and sends the last minute over USB serial.</p>
           <div class="stats mini">
@@ -61,7 +61,7 @@
       </article>
       <article class="tile tile-wide reveal">
         <div class="tile-text">
-          
+          <p class="tile-meta">3rd Year · Signals and Systems · Nov 2026</p>
           <h3>Flying an unstable aircraft.</h3>
           <p>Flew a simulated aircraft by hand, then modelled my own control in the simplest way: a fixed gain of 0.538 followed by a pure time delay of 0.27&nbsp;s. My data then showed the model was missing something: I was using integral action. Showed from the Bode plot why pilot-induced oscillation happens, measuring a period of 2.26&nbsp;s against 2.09&nbsp;s predicted. Then replaced myself with an autopilot: the proportional loop went critical at a gain of 16.1, I set PID gains from that, and fixed integrator wind-up by bounding the integrator at Q&nbsp;≈&nbsp;0.21.</p>
           <div class="stats mini">
@@ -72,20 +72,20 @@
         <figure class="tile-img"><img src="../assets/control/fig04.png" alt="Error and control input during pilot-induced oscillation" loading="lazy"><figcaption>Error and control input during pilot-induced oscillation.</figcaption></figure>
       </article>
       <article class="tile reveal">
-        
+        <p class="tile-meta">3rd Year · RF Electronics · Nov 2026</p>
         <h3>A superheterodyne AM radio, one block at a time.</h3>
         <p>An RF tank tuning 520–1600&nbsp;kHz with Q&nbsp;≈&nbsp;91 at 1&nbsp;MHz, a local oscillator that held its 455&nbsp;kHz offset only over part of the dial, a 444–468&nbsp;kHz IF filter, the mixer and the demodulator. Assembled, it picked up BBC Radio Cambridgeshire; the simpler "crystal set" picked up nothing.</p>
         <figure class="tile-img"><img src="../assets/rf/radio.png" alt="Oscilloscope capture of the assembled radio" loading="lazy"><figcaption>Oscilloscope capture of the assembled radio.</figcaption></figure>
       </article>
       <article class="tile reveal">
-        
+        <p class="tile-meta">3rd Year · Statistical Signal Processing · 2026</p>
         <h3>Random number generation from scratch.</h3>
         <p>Wrote a linear congruential generator and turned uniform samples into other distributions by transformation and the inverse-CDF method, checking each histogram against theory. The full report tested a physical "random" pointer over 214 observations.</p>
         <figure class="tile-img"><img src="../assets/ssp/q2-log.png" alt="Histogram of transformed random samples with theoretical density" loading="lazy"><figcaption>Histogram of transformed samples against the theoretical density.</figcaption></figure>
       </article>
       <article class="tile tile-wide reveal">
         <div class="tile-text">
-          
+          <p class="tile-meta">3rd Year · Semiconductor Engineering · Dec 2026</p>
           <h3>Schottky versus p-n, measured.</h3>
           <p>Measured a Schottky barrier diode against a silicon p-n diode. With no capacitance meter, I read the diode's capacitance from the drop in an oscillator's frequency, and a straight-line fit (R² = 0.994) gave the stray capacitance and the doping density: about one dopant atom in 9.6 million. Current–voltage fits gave ideality factors of 1.04 for the Schottky diode, carried by majority carriers, and 1.89 for the p-n diode, where recombination pushes it towards 2.</p>
           <div class="stats mini">
@@ -96,13 +96,13 @@
         <figure class="tile-img"><img src="../assets/semi/cv.png" alt="Capacitance–voltage data for the Schottky diode with a least-squares fit" loading="lazy"><figcaption>Capacitance–voltage data for the Schottky diode, with a least-squares fit.</figcaption></figure>
       </article>
       <article class="tile reveal">
-        
+        <p class="tile-meta">2nd Year · Extended coursework · Mar 2026</p>
         <h3>Windowing and spectral leakage.</h3>
         <p>Compared rectangular, Hann, Hamming and Blackman windows on a two-tone signal with a deliberately off-bin 5.25&nbsp;Hz tone, to show the trade-off between leakage and frequency resolution.</p>
         <figure class="tile-img"><img src="../assets/signals/rect_vs_hann.png" alt="Rectangular versus Hann window spectra" loading="lazy"><figcaption>Spectra with a rectangular window and a Hann window.</figcaption></figure>
       </article>
       <article class="tile reveal">
-        
+        <p class="tile-meta">2nd Year · Data science</p>
         <h3>Modelling 60 years of atmospheric CO₂.</h3>
         <p>Fitted linear and quadratic trends to the Mauna Loa CO₂ record from 1958 to 2019, then used the DFT to find and model the yearly cycle left in the residuals.</p>
         <figure class="tile-img"><img src="../assets/data/CO2_combined_fit.png" alt="Atmospheric CO2 from 1958 to 2019 with fitted model" loading="lazy"><figcaption>Mauna Loa CO₂ from 1958 to 2019, with the fitted model.</figcaption></figure>
