@@ -42,7 +42,8 @@
     </dl>
   </div>
   <div class="wrap">
-    <div class="media wide white reveal"><img src="../assets/flight/chart.png" width="1500" height="750" alt="Hamburg–Lima return fare alerts from February to April 2026, rising, with a linear regression extended to the 5 September departure" loading="lazy"></div>
+    <div class="media wide white reveal"><img src="../assets/flight/chart_mpl.png" width="1500" height="750" alt="Matplotlib plot of Hamburg–Lima return fare alerts with a dashed linear regression forecast to the 5 September departure" loading="lazy"></div>
+    <p class="caption center">The tracker&#39;s own plot: every price alert for one route, with the linear regression forecast to departure.</p>
     <div class="stats">
       <div class="stat reveal"><span class="stat-num gradient">10</span><span class="stat-label">real price alerts for a Hamburg–Lima return on 5 Sep</span></div>
       <div class="stat reveal"><span class="stat-num gradient">+£116</span><span class="stat-label">a month: the straight-line fit's predicted price rise</span></div>
@@ -53,6 +54,8 @@
       <p class="reveal"><b>The model is wrong, and that's the point.</b> The fare climbed from £1,125 to £1,334 in a month, and the straight-line fit extrapolates that to about £1,870 on departure day. It won't go that way: prices jump and dip from one alert to the next. Flight prices aren't linear in time, so the next version needs a model built on days-to-departure, not a straight line.</p>
       <p class="reveal"><b>What it taught me.</b> Building it with a coding agent showed me that the limit was no longer what I knew how to code, but what I could think of building.</p>
     </div>
+    <div class="media wide white reveal"><img src="../assets/flight/chart.png" width="1500" height="750" alt="Annotated chart: Hamburg–Lima fare alerts rising from £1,125 to £1,334, with the straight-line fit predicting about £1,872 on the 5 September departure" loading="lazy"></div>
+    <p class="caption center">Why the straight line fails: extended to departure day, it predicts a fare of about £1,870.</p>
   </div>
 </section>
 
@@ -63,7 +66,7 @@
       <article class="box white reveal">
         <a class="box-media" href="../projects/labs.html" tabindex="-1" aria-hidden="true"><img src="../assets/sdr/test2.png" alt="" loading="lazy"></a>
         <div class="box-text">
-          <p class="box-eyebrow">University labs · 2nd and 3rd Year</p>
+          <p class="box-eyebrow">University labs</p>
           <h3>Theory, tested on the bench.</h3>
           <p>Eight labs from my Cambridge Engineering degree: an OFDM link over software-defined radios, an AM radio, semiconductor devices, flight control, microcontrollers and signal processing.</p>
           <a class="btn-more" href="../projects/labs.html"><span>View labs</span><span aria-hidden="true">→</span></a>
